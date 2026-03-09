@@ -1,0 +1,22 @@
+# 의존성
+node_modules/
+
+# 빌드 결과물
+dist/
+
+# TypeScript 캐시
+*.tsbuildinfo
+
+# 환경변수 / 인증 정보 (절대 커밋 금지)
+.env
+.env.*
+credentials.json
+*-credentials.json
+*service-account*.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
